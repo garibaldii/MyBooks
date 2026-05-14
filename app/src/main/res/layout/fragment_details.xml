@@ -1,13 +1,141 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".DetailsFragment">
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ui.DetailsFragment"
+    android:layout_margin="16dp"
+    >
+
+    <ImageView
+        android:id="@+id/imageview_back"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_arrow_back"
+
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        />
 
     <TextView
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:text="Hello" />
+        android:id="@+id/textview_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
 
-</FrameLayout>
+        app:layout_constraintTop_toBottomOf="@+id/imageview_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        android:gravity="center"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:text="Dom Casmurro"
+
+        android:layout_marginTop="10dp"
+        />
+
+    <TextView
+        android:id="@+id/textview_author_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+
+        app:layout_constraintTop_toBottomOf="@+id/textview_title"
+        app:layout_constraintStart_toStartOf="parent"
+
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:text="Author"
+
+        android:layout_marginTop="20dp"
+
+        />
+    <TextView
+        android:id="@+id/textview_author"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+
+        app:layout_constraintTop_toBottomOf="@+id/textview_author_label"
+        app:layout_constraintStart_toStartOf="parent"
+
+        android:textSize="20sp"
+        android:text="Machado de Asis"
+
+        />
+
+    <TextView
+        android:id="@+id/textview_genre_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+
+        app:layout_constraintTop_toBottomOf="@+id/textview_author"
+        app:layout_constraintStart_toStartOf="parent"
+
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:text="Gênero"
+
+        android:layout_marginTop="20dp"
+        />
+
+    <TextView
+        android:id="@+id/textview_genre"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+
+        app:layout_constraintTop_toBottomOf="@+id/textview_genre_label"
+        app:layout_constraintStart_toStartOf="parent"
+        android:background="@drawable/rounded_label_teal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+
+        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:text="Romance"
+
+        android:layout_marginTop="10dp"
+        />
+
+    <TextView
+        android:id="@+id/textview_favorite_label"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+
+        app:layout_constraintTop_toBottomOf="@+id/textview_genre"
+        app:layout_constraintStart_toStartOf="parent"
+
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:text="Livro Favorito?"
+
+        android:layout_marginTop="20dp"
+        />
+    <CheckBox
+        android:id="@+id/checkbox_favorite"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textview_favorite_label"
+        android:text="Favorito"
+
+        android:checked="true"
+        />
+
+    <Button
+        android:id="@+id/button_remove"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="Remover Livro"
+        android:backgroundTint="@color/red"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp"
+        />
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
